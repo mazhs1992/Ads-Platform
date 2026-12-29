@@ -53,6 +53,7 @@ polars==1.38.1
 polars-runtime-32==1.38.1
 pre_commit==4.5.1
 propcache==0.4.1
+psycopg2-binary==2.9.13
 pyarrow==23.0.1
 pyasn1==0.6.2
 pyasn1_modules==0.4.2
